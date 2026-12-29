@@ -11,6 +11,17 @@ A PINN learns to solve a differential equation from the equation itself, without
 | `falling_object.ipynb` | d²h/dt² = −g, h(0) = 10, h'(0) = 0 | A ball dropped from 10 m |
 | `air_drag.ipynb` | dv/dt = g − kv, v(0) = 0 | Falling with air drag, reaching terminal velocity |
 
+## Results
+
+**Exponential decay**
+![decay](decay.png)
+
+**Falling ball**
+![falling](falling.png)
+
+**Falling with air drag**
+![drag](drag.png)
+
 ## How it works
 
 The loss has two parts:
